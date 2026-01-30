@@ -1,0 +1,7 @@
+ultralytics==8.0.196
+streamlit==1.30.0
+opencv-python
+Pillow
+matplotlib
+pandas
+fpdf2

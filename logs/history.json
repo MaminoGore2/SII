@@ -1,0 +1,117 @@
+[
+  {
+    "timestamp": "2026-01-25T17:20:23",
+    "source": "upload",
+    "original_filename": "orig.jpg",
+    "total_detections": 5,
+    "bicycle_count": 4,
+    "occupancy_class": 2,
+    "occupancy_label": "средняя",
+    "counts_by_class": {
+      "bicycle": 4,
+      "motorcycle": 1
+    },
+    "processing_time_sec": 2.363,
+    "image_width": 1333,
+    "image_height": 1000,
+    "model_name": "yolov8n-seg"
+  },
+  {
+    "timestamp": "2026-01-25T19:15:28",
+    "source": "upload",
+    "original_filename": "orig.jpg",
+    "total_detections": 5,
+    "bicycle_count": 4,
+    "occupancy_class": 2,
+    "occupancy_label": "средняя",
+    "counts_by_class": {
+      "bicycle": 4,
+      "motorcycle": 1
+    },
+    "processing_time_sec": 0.727,
+    "image_width": 1333,
+    "image_height": 1000,
+    "model_name": "yolov8n-seg"
+  },
+  {
+    "timestamp": "2026-01-25T21:57:32",
+    "source": "upload",
+    "original_filename": "orig.jpg",
+    "total_detections": 5,
+    "bicycle_count": 4,
+    "occupancy_class": 2,
+    "occupancy_label": "средняя",
+    "counts_by_class": {
+      "bicycle": 4,
+      "motorcycle": 1
+    },
+    "processing_time_sec": 1.997,
+    "image_width": 1333,
+    "image_height": 1000,
+    "model_name": "yolov8n-seg"
+  },
+  {
+    "timestamp": "2026-01-26T15:44:37",
+    "source": "upload",
+    "original_filename": "вел1.jpg",
+    "total_detections": 3,
+    "bicycle_count": 3,
+    "occupancy_class": 2,
+    "occupancy_label": "средняя",
+    "counts_by_class": {
+      "bicycle": 3
+    },
+    "processing_time_sec": 0.435,
+    "image_width": 1024,
+    "image_height": 768,
+    "model_name": "yolov8n-seg"
+  },
+  {
+    "timestamp": "2026-01-26T15:44:56",
+    "source": "upload",
+    "original_filename": "вел2.jpg",
+    "total_detections": 0,
+    "bicycle_count": 0,
+    "occupancy_class": 0,
+    "occupancy_label": "пусто",
+    "counts_by_class": {},
+    "processing_time_sec": 0.493,
+    "image_width": 1333,
+    "image_height": 1000,
+    "model_name": "yolov8n-seg"
+  },
+  {
+    "timestamp": "2026-01-26T15:45:10",
+    "source": "upload",
+    "original_filename": "вел3.jpg",
+    "total_detections": 9,
+    "bicycle_count": 5,
+    "occupancy_class": 2,
+    "occupancy_label": "средняя",
+    "counts_by_class": {
+      "car": 2,
+      "bicycle": 5,
+      "backpack": 2
+    },
+    "processing_time_sec": 0.482,
+    "image_width": 768,
+    "image_height": 1024,
+    "model_name": "yolov8n-seg"
+  },
+  {
+    "timestamp": "2026-01-28T22:18:12",
+    "source": "upload",
+    "original_filename": "вел1.jpg",
+    "total_detections": 3,
+    "bicycle_count": 3,
+    "occupancy_class": 2,
+    "occupancy_label": "средняя",
+    "counts_by_class": {
+      "bicycle": 3
+    },
+    "processing_time_sec": 0.932,
+    "image_width": 1024,
+    "image_height": 768,
+    "model_name": "yolov8n-seg"
+  }
+]
